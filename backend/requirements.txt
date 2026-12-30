@@ -23,7 +23,7 @@ joblib>=1.4.2
 
 # Phase 6: Real-Time Security, MFA & Encryption
 pyotp>=2.9.0
-qrcode>=8.0
+qrcode>=8.3.1
 cryptography>=44.0.0
 
 # Phase 7: Optional Generative AI Analyst
